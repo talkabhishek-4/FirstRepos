@@ -36,9 +36,9 @@
 
         .n span {
 
-            border: 2px solid rgb(104, 92, 92);
-            padding: 4px;
-            border-radius: 9px;
+            border: 1px solid rgb(190, 179, 179);
+            padding: 3px;
+            border-radius: 5px;
             font-size: 15px;
 
         }
